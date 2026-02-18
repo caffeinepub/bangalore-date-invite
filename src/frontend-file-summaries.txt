@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component managing the date invitation flow with state for confirmation and rendering hero, itinerary, decision, or confirmation sections based on user interaction.",
+  "frontend/src/components/InviteLayout.tsx": "Layout wrapper component providing consistent structure with background, main content area, and footer including caffeine.ai attribution.",
+  "frontend/src/components/BangaloreBackground.tsx": "Decorative background component layering Bangalore evening imagery with gradients and blur effects for atmospheric depth while maintaining text readability.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section featuring the main headline \"Will You Go on a Date With Me?\" with romantic messaging, music toggle, and smooth scroll navigation to decision area.",
+  "frontend/src/components/sections/ItinerarySection.tsx": "Itinerary section displaying four date plan steps in card format with icons, titles, and descriptions for the Shivaji Nagar and Frazer Town experience, using standard ASCII characters for compatibility.",
+  "frontend/src/components/sections/DecisionSection.tsx": "Decision section with prominent \"Yes\" button that opens WhatsApp with prefilled message and triggers confirmation UI transition, plus playful evasive \"Think Again?\" button.",
+  "frontend/src/components/sections/ConfirmationSection.tsx": "Confirmation screen displaying celebratory message \"Yay! It's a date in Shivaji Nagar & Frazer Town ❤️\" with next steps and decorative animations.",
+  "frontend/src/components/EvasiveButton.tsx": "Playful button component that moves away on hover/touch with limited evasions to maintain user-friendly interaction without frustration.",
+  "frontend/src/components/MusicToggle.tsx": "Toggle control for optional soft instrumental background music, defaulting to off and requiring explicit user interaction to play, using Volume2 and VolumeX icons from lucide-react.",
+  "frontend/src/hooks/useFadeInOnView.ts": "Custom hook using IntersectionObserver to trigger fade-in animations when elements enter viewport, respecting reduced-motion preferences.",
+  "frontend/src/hooks/usePrefersReducedMotion.ts": "Custom hook detecting user's reduced-motion preference via media query for accessible animation control.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks; intentionally minimal as this static invitation requires no backend queries.",
+  "frontend/src/index.css": "Global styles defining romantic warm color palette (peach/blush/cream/gold) in OKLCH, custom animations (fade-in, float, heartbeat), and typography with Playfair Display and Inter fonts.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with romantic color tokens, custom fonts (Playfair Display serif, Inter sans), enhanced shadows, and consistent border radius."
+}

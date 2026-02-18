@@ -1,0 +1,54 @@
+{
+  "kind": "build_request",
+  "title": "Update “Yes” button to open WhatsApp link",
+  "projectName": "Bangalore Date Invite",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Update the “Yes! Let’s go! ❤️” button in the Decision section so that clicking it opens this exact WhatsApp wa.me URL: https://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Edit your “Yes” button link to this\nhttps://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the user clicks the “Yes! Let’s go! ❤️” button, the browser navigates to the provided WhatsApp URL (including the prefilled text).",
+        "The URL used matches the user-provided link exactly, including encoding and the heart emoji."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Ensure the on-page confirmation behavior is not the only result of clicking “Yes”: after clicking “Yes”, the WhatsApp link is opened, and the existing confirmation state still transitions to the final confirmation section (so the page remains usable even if WhatsApp is blocked).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Edit your “Yes” button link to this\nhttps://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking “Yes” triggers opening the WhatsApp link and also transitions the UI to the existing Confirmation section as currently implemented.",
+        "No other buttons (including “Think Again?”) are changed."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (shadcn components); compose them instead.",
+    "Keep the app as a simple static single-page experience; do not add backend persistence or require authentication changes."
+  ],
+  "nonGoals": [
+    "Adding analytics, tracking, or recording the recipient’s response in the app.",
+    "Changing the itinerary, hero copy, background visuals, animations, or the “Think Again?” evasive behavior beyond what is required to update the “Yes” click behavior."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

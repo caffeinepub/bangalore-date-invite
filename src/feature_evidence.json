@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-yes-let-s-go-button-in-the-decision-section-so-that-clicking-it-opens-this-exact-whatsapp-wa-me-url-https-wa-me-8073023217-text-i-20said-20yes-20to-20our-20shivaji-20nagar-20-26-20frazer-20town-20date-20",
+      "featureTitle": "Update the “Yes! Let’s go! ❤️” button in the Decision section so that clicking it opens this exact WhatsApp wa.me URL: https://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️",
+      "files": [
+        "frontend/src/components/sections/DecisionSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-on-page-confirmation-behavior-is-not-the-only-result-of-clicking-yes-after-clicking-yes-the-whatsapp-link-is-opened-and-the-existing-confirmation-state-still-transitions-to-the-final-confirmation-section-so-the-page-remains-usable-even-if-whatsapp-is-blocked",
+      "featureTitle": "Ensure the on-page confirmation behavior is not the only result of clicking “Yes”: after clicking “Yes”, the WhatsApp link is opened, and the existing confirmation state still transitions to the final confirmation section (so the page remains usable even if WhatsApp is blocked).",
+      "files": [
+        "frontend/src/components/sections/DecisionSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

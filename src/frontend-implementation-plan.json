@@ -1,0 +1,42 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Decision “Yes” button to open WhatsApp link while preserving confirmation flow",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Make the “Yes! Let’s go! ❤️” button open the exact provided WhatsApp wa.me URL.",
+      "acceptanceCriteria": [
+        "When the user clicks the “Yes! Let’s go! ❤️” button, the browser navigates to the provided WhatsApp URL (including the prefilled text).",
+        "The URL used matches the user-provided link exactly, including encoding and the heart emoji."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/DecisionSection.tsx",
+          "operation": "modify",
+          "description": "Update the existing “Yes! Let's go! ❤️” click handler to open the exact WhatsApp URL (https://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️), keeping the UI as a simple single-page experience. Compose the existing shadcn-ui Button (do not modify files under frontend/src/components/ui). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Ensure clicking “Yes” both opens WhatsApp and still transitions to the existing Confirmation section; do not change other buttons.",
+      "acceptanceCriteria": [
+        "Clicking “Yes” triggers opening the WhatsApp link and also transitions the UI to the existing Confirmation section as currently implemented.",
+        "No other buttons (including “Think Again?”) are changed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/DecisionSection.tsx",
+          "operation": "modify",
+          "description": "Adjust the “Yes” onClick behavior to attempt opening WhatsApp (e.g., via a new tab/window) and always call the existing onConfirm callback so the UI transitions to the Confirmation section even if WhatsApp is blocked. Ensure EvasiveButton (“Think Again?”) remains unchanged. Compose the existing shadcn-ui Button (do not modify files under frontend/src/components/ui). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Confirm the DecisionSection onConfirm wiring remains intact and unchanged (DecisionSection still triggers the existing confirmation state transition) after updating the “Yes” click behavior; do not introduce new routes/pages or persistence."
+        }
+      ]
+    }
+  ]
+}

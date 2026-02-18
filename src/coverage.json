@@ -1,0 +1,50 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-18T07:09:36.191Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-11",
+        "summary": "Update the “Yes! Let’s go! ❤️” button in the Decision section so that clicking it opens this exact WhatsApp wa.me URL: https://wa.me/8073023217?text=I%20said%20YES%20to%20our%20Shivaji%20Nagar%20%26%20Frazer%20Town%20date%20❤️",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/DecisionSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/DecisionSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Ensure the on-page confirmation behavior is not the only result of clicking “Yes”: after clicking “Yes”, the WhatsApp link is opened, and the existing confirmation state still transitions to the final confirmation section (so the page remains usable even if WhatsApp is blocked).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/DecisionSection.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/DecisionSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/sections/DecisionSection.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
